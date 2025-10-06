@@ -1,0 +1,5 @@
+moshi
+torch
+pyaudio
+numpy
+sentencepiece
